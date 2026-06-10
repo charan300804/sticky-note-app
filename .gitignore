@@ -1,0 +1,71 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+web_modules/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Hardhat/Solidity compilation artifacts
+blockchain/artifacts/
+blockchain/cache/
+blockchain/deploy_output.txt
+blockchain/deploy_output_utf8.txt
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Diagnostic reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Directory for instrumented code coverage downloads
+lib-cov
+coverage
+coverage.json
+
+# Grunt folders
+.grunt
+
+# Bower dependency folder
+bower_components
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary add-ons
+build/Release
+
+# Dependency directories
+bin-debug/
+bin-release/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Frontend build outputs
+frontend/dist/
+frontend/dist-ssr/
