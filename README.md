@@ -1,5 +1,9 @@
 # 📝 Sticky Note — Blockchain-Secured Web Application
 
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-yellow?logo=javascript&style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+
+
 Sticky Note is a premium, full-stack, decentralized note-taking application (dApp) designed to guarantee the security, privacy, and absolute integrity of personal notes. By leveraging a local Ethereum blockchain network (via Hardhat) alongside a traditional cloud database (MongoDB), Sticky Note creates an immutable, tamper-proof audit trail for every note you write.
 
 ---
